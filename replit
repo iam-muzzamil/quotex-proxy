@@ -1,0 +1,15 @@
+run = "pip install -q -r requirements.txt && python3 proxy.py"
+language = "python3"
+entrypoint = "proxy.py"
+
+[nix]
+channel = "stable-23_11"
+
+[env]
+PYTHONUNBUFFERED = "1"
+
+[packager]
+language = "python3"
+[packager.features]
+packageSearch = true
+guessImports = true

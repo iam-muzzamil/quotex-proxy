@@ -1,0 +1,2 @@
+pyquotex>=1.40
+httpx>=0.27
